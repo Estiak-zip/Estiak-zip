@@ -1,13 +1,8 @@
- 
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,40:263449,75:574936,100:9B7653&height=165&section=header&animation=twinkling" width="100%" />
 
-</div>
+<h1 align="center">── A little about me ──</h1>
 
-<h2 align="center">── A little about me ──</h2>
-
-Hi there 👋
+##Hi there 👋
 
 I'm **Estiak**.
 
@@ -32,7 +27,7 @@ Always experimenting with different technologies, learning new concepts, and fig
 
 `Cybersecurity` &nbsp; · &nbsp; `Machine Learning` &nbsp; · &nbsp; `Systems`
 
-`Java` &nbsp; · &nbsp; `Data Structures & Algorithms`
+ · &nbsp; `Data Structures & Algorithms`
 
 </div>
 
