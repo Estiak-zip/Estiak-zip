@@ -5,7 +5,9 @@
 
 </div>
 
-## Hi there 👋
+<h2 align="center">── A little about me ──</h2>
+
+Hi there 👋
 
 I'm **Estiak**.
 
@@ -15,7 +17,6 @@ I'm currently exploring cybersecurity, machine learning, systems, and basically 
 
 Always experimenting with different technologies, learning new concepts, and figuring things out along the way.
 
-When I'm not coding, you'll probably find me watching football, anime, exploring history & culture or falling into another completely unnecessary internet rabbit hole.
 
 <h2 align="center">✦ My Digital Toolbox ✦</h2>
 
@@ -39,15 +40,9 @@ When I'm not coding, you'll probably find me watching football, anime, exploring
 
 <div align="center">
 
-When I'm away from my editor, you'll probably find me watching football, enjoying anime and manga, exploring history and culture, or discovering something interesting down another internet rabbit hole.
+When I'm not coding, you'll probably find me watching football, anime, exploring history & culture or falling into another completely unnecessary internet rabbit hole.
 
-<br/>
 
-Football &nbsp; · &nbsp; Anime & Manga &nbsp; · &nbsp; History & Culture &nbsp; · &nbsp; Philosophy &nbsp; · &nbsp; Faith
-
-</div>
-
-<br/>
 
 <div align="center">
 
