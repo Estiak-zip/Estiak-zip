@@ -2,9 +2,7 @@
 
 <h1 align="center">── A little about me ──</h1>
 
-## Hi
-
-I'm **Estiak**.
+## Hi👋 I'm Estiak
 
 CSE major, lifelong learner, and professional overthinker.
 
