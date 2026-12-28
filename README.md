@@ -1,5 +1,3 @@
-
-
 <h1 align="center">── A little about me ──</h1>
 
 ## Hi👋 I'm Estiak
@@ -34,6 +32,3 @@ Always experimenting with different technologies, learning new concepts, and fig
 <div align="center">
 
 When I'm not coding, you'll probably find me watching football, anime, exploring history & culture or falling into another completely unnecessary internet rabbit hole.
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B7653,40:574936,75:263449,100:101827&height=100&section=footer&animation=twinkling" width="100%" />
-</div>
