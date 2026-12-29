@@ -17,13 +17,15 @@ Always experimenting with different technologies, learning new concepts, and fig
 
 </div>
 
-<h2 align="center">── A few things on my mind ──</h2>
+<h2 align="center">✦ Areas of Interest ✦</h2>
 
 <div align="center">
 
-`Cybersecurity` &nbsp; · &nbsp; `Machine Learning` &nbsp; · &nbsp; `Systems`
+`Cybersecurity` &nbsp; · &nbsp; `Machine Learning` &nbsp; · &nbsp; `Linux & Systems`
 
- · &nbsp; `Data Structures & Algorithms`
+`Operating Systems` &nbsp; · &nbsp; `Open Source` &nbsp; · &nbsp; `Data Structures & Algorithms`
+
+</div>
 
 </div>
 
