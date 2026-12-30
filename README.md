@@ -6,7 +6,7 @@ CSE major, lifelong learner, and professional overthinker.
 
 I'm currently exploring cybersecurity, machine learning, systems, and basically anything that makes me curious enough to spend hours figuring out how it works.
 
-Always experimenting with different technologies, learning new concepts, and figuring things out along the way.
+Fascinated by how things work, why they work, and what more can be done with them.
 
 
 <h2 align="center">✦ My Digital Toolbox ✦</h2>
