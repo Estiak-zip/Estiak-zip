@@ -9,7 +9,7 @@ I'm currently exploring cybersecurity, machine learning, systems, and basically 
 Fascinated by how things work, why they work, and what more can be done with them.
 
 
-<h2 align="center">✦ My Digital Toolbox ✦</h2>
+<h2 align="center">✧ My Digital Toolbox ✧</h2>
 
 <div align="center">
 
@@ -17,7 +17,7 @@ Fascinated by how things work, why they work, and what more can be done with the
 
 </div>
 
-<h2 align="center">✦ Areas of Interest ✦</h2>
+<h2 align="center">✧ Areas of Interest ✧</h2>
 
 <div align="center">
 
